@@ -10,7 +10,6 @@ import {
   ArrowUpRight,
   Copy,
   Check,
-  Sparkles,
   RotateCw
 } from 'lucide-react';
 import { resumeData } from '../data/resumeData';

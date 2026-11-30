@@ -29,9 +29,9 @@ export const resumeData = {
       detail: 'Web Backend, Desktop Engine & System Utility'
     },
     {
-      value: '08',
+      value: '09',
       label: 'Technical Domains',
-      detail: 'Backend, QA, DevOps, Security, Systems & Networking'
+      detail: 'Backend, Frontend, QA, DevOps, Security & Systems'
     },
     {
       value: 'Live',
@@ -82,8 +82,19 @@ export const resumeData = {
       ]
     },
     {
-      id: 'infra-devops',
+      id: 'frontend-dev',
       index: '03',
+      category: 'Frontend',
+      description: 'Component-based web interfaces, semantic markup, and responsive styling.',
+      skills: [
+        'Vue.js (basic)',
+        'HTML',
+        'CSS (basic)'
+      ]
+    },
+    {
+      id: 'infra-devops',
+      index: '04',
       category: 'Infrastructure & DevOps',
       description: 'Cloud deployment pipelines, in-memory caching/queues, and collaborative version control.',
       skills: [
@@ -95,7 +106,7 @@ export const resumeData = {
     },
     {
       id: 'security',
-      index: '04',
+      index: '05',
       category: 'Security',
       description: 'Access governance, system activity auditing, and Philippine data privacy compliance.',
       skills: [
@@ -106,7 +117,7 @@ export const resumeData = {
     },
     {
       id: 'db-data',
-      index: '05',
+      index: '06',
       category: 'Databases & Data Tools',
       description: 'Relational database management, SQL querying, data cleaning, and reporting analytics.',
       skills: [
@@ -118,7 +129,7 @@ export const resumeData = {
     },
     {
       id: 'systems-admin',
-      index: '06',
+      index: '07',
       category: 'Systems & Networking',
       description: 'Operating system administration, disk storage management, and virtualized environments.',
       skills: [
@@ -129,7 +140,7 @@ export const resumeData = {
     },
     {
       id: 'networking',
-      index: '07',
+      index: '08',
       category: 'Networking',
       description: 'Network topology simulation, IPv4 addressing, wireless configuration, and physical cabling.',
       skills: [
@@ -142,7 +153,7 @@ export const resumeData = {
     },
     {
       id: 'tools-scripting',
-      index: '08',
+      index: '09',
       category: 'Tools & Scripting Literacy',
       description: 'Automation scripting and multi-language programming foundation.',
       skills: [
@@ -150,6 +161,7 @@ export const resumeData = {
         'PHP',
         'Python',
         'Java (basic)',
+        'JavaScript (basic)',
         'C++ (basic)'
       ]
     }

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Search, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { resumeData } from '../data/resumeData';
 
 export default function SkillsSection() {
@@ -7,8 +7,8 @@ export default function SkillsSection() {
   const [selectedSkill, setSelectedSkill] = useState(null);
 
   const filterGroups = [
-    { id: 'all', label: 'All Domains (08)' },
-    { id: 'backend', label: 'Backend & DevOps', ids: ['backend-dev', 'infra-devops', 'db-data'] },
+    { id: 'all', label: 'All Domains (09)' },
+    { id: 'web-dev', label: 'Backend, Frontend & DevOps', ids: ['backend-dev', 'frontend-dev', 'infra-devops', 'db-data'] },
     { id: 'qa-sec', label: 'QA & Security', ids: ['qa-ops', 'security'] },
     { id: 'sys-net', label: 'Systems, Net & Tools', ids: ['systems-admin', 'networking', 'tools-scripting'] }
   ];
